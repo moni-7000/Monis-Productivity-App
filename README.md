@@ -3,7 +3,7 @@
 
 A simple pink/dark neon productivity app with sound effects.
 
-![moni app showcase](../screenshots/MoniModeShowcase.gif)
+![monishowcase](../screenshots/MoniModeShowcase.gif)
 
 ## Features
 - 4 Function calculator

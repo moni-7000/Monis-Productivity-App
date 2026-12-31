@@ -18,5 +18,5 @@ A simple pink/dark neon productivity app with sound effects.
 - Pygame
 
 ## Installation
-Simply install the executable and run to use!
+Simply install the executable and run to use
 - Note: *Windows defender will likely flag this because it was made via pyinstaller and not digitally signed. Though, it is a false-positive.*

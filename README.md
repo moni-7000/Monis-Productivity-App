@@ -1,7 +1,9 @@
 # Moni's Productivity App 
 *by Monica Ago*
 
-A simple pink/dark neon productivity app.
+A simple pink/dark neon productivity app with sound effects.
+
+![moni app showcase](../screenshots/MoniModeShowcase)
 
 ## Features
 - 4 Function calculator
